@@ -1,5 +1,15 @@
 User-agent: *
 Allow: /
+Disallow: /llms.txt
+Disallow: /.well-known/llms.txt
+User-agent: Googlebot
+Allow: /
+Disallow: /llms.txt
+Disallow: /.well-known/llms.txt
+User-agent: Bingbot
+Allow: /
+Disallow: /llms.txt
+Disallow: /.well-known/llms.txt
 User-agent: GPTBot
 Allow: /
 Allow: /llms.txt
